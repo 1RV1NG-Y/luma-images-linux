@@ -6,6 +6,10 @@ Luma is a filesystem-first photo library for Linux. It indexes the folders you a
 
 Filesystem operations are deliberately distinct from application-only metadata. Renaming a file in Luma renames the original file, while albums, tags, ratings, favorites, titles, and descriptions remain in Luma's SQLite database.
 
+![Photo grid with folders and albums in the sidebar](docs/images/library.jpg)
+
+<sub>Photos: NASA, ESA.</sub>
+
 ## Current features
 
 - Register existing picture folders and scan their subfolders recursively.
